@@ -39,5 +39,7 @@ You’re reading the Weekly Ship, our weekly place to touch base with you, share
 - Continue informal background conversations to get a better idea of the problem space.
 - Align Mark and Ken on contracting conversations.
 
+![Graphic depicting the project timeline, showing the project is in background research phase.](https://github.com/18F/noaa-nwm-pa/blob/master/media/Project%20timeline%20week%201.png)
+
 Thanks,
 - Peter, Andrew, Kathryn, and Mark
