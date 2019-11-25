@@ -6,3 +6,4 @@ Weekly updates:
 - [[October 21: Research underway, meeting Thursday.|Weekly-Ship:-Research-underway,-meeting-Thursday.]]
 - [[October 29: Workshop recap, diving into more research.|Weekly-Ship:-Workshop-recap,-diving-into-more-research.]]
 - [[November 18: Onsite Tuesday, demo Friday|Weekly-Ship:-Onsite-Tuesday,-demo-Friday]]
+- [[November 25: ]]
