@@ -1,6 +1,8 @@
 Hi all,
 Peter and Andrew were onsite at the National Water Center in Tuscaloosa last week and we learned a lot from our sessions on Tuesday and from listening in on Wednesday. 
+
 We loved the depth of participation in Friday’s Sprint Demo. We’re attaching the slide desk (as presented) and the list of consensus hypotheses that we generated. Let us know if you spot a difference between your notes and what’s listed! Do so by email, or as an issue on the GitHub version: https://github.com/18F/noaa-nwm-pa/blob/master/hypotheses.md
+
 As you know, it’s Thanksgiving week. Peter and Andrew are working short weeks, then gearing up for a final week of report writing. 
 
 **Last week**
